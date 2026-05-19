@@ -1,32 +1,57 @@
-# Environment / secrets
-.env
-.env.*
-!.env.example
-!.env.sample
-*.env
-secrets/
-*.pem
-*.key
-credentials.json
-service-account*.json
+```
+# Dependencies
+node_modules/
 
-# OS / editor
-.DS_Store
-Thumbs.db
+# Backup files
+*.bak
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Logs
+*.log
+
+# Editor/IDE
 .vscode/
 .idea/
 *.swp
+*.swo
+*.tmp
+
+# Build artifacts
+dist/
+build/
+target/
 
 # Python
 __pycache__/
-*.py[cod]
-*.egg-info/
-.venv/
-venv/
+*.pyc
+*.pyo
+*.pyd
 
-# Node
-node_modules/
+# Compression
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
 
-# Logs / temp
-*.log
-tmp/
+# System
+.DS_Store
+Thumbs.db
+```
