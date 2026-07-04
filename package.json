@@ -1,0 +1,26 @@
+{
+  "name": "generative-media-skills-mcp",
+  "version": "1.0.0",
+  "description": "MCP Server for Generative Media Skills - 55 library skills (core excluded)",
+  "type": "module",
+  "main": "mcp-skills-server.js",
+  "bin": {
+    "generative-media-skills-mcp": "./mcp-skills-server.js"
+  },
+  "scripts": {
+    "start": "node mcp-skills-server.js",
+    "serve": "node mcp-skills-server.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "zod": "^3.22.0"
+  },
+  "keywords": [
+    "mcp",
+    "generative-media",
+    "ai-skills",
+    "image-generation",
+    "video-generation"
+  ],
+  "license": "MIT"
+}
